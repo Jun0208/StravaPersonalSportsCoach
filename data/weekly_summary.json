@@ -1,45 +1,43 @@
 {
-  "week_start": "2026-11-09",
-  "week_end": "2026-11-15",
-  "generated_at": "2026-11-16T17:51:27.600442",
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "generated_at": "2026-11-23T19:46:26.941404",
   "running": {
-    "count": 2,
-    "distance_km": 11.65,
-    "moving_time_min": 66.8,
-    "elevation_gain_m": 77.0,
-    "avg_pace_min_per_km": 5.74,
-    "avg_heartrate": 143.8,
-    "longest_run_km": 5.91,
-    "fastest_pace_min_per_km": 5.74
+    "count": 0,
+    "distance_km": 0.0,
+    "moving_time_min": 0.0,
+    "elevation_gain_m": 0.0,
+    "avg_pace_min_per_km": null,
+    "avg_heartrate": null
   },
   "all_sports": {
     "count": 3,
-    "distance_km": 11.65,
-    "moving_time_min": 109.0,
-    "elevation_gain_m": 77.0,
-    "avg_pace_min_per_km": 9.36,
-    "avg_heartrate": 129.8,
-    "longest_run_km": 5.91,
-    "fastest_pace_min_per_km": 5.74
+    "distance_km": 4.58,
+    "moving_time_min": 94.2,
+    "elevation_gain_m": 30.0,
+    "avg_pace_min_per_km": 20.58,
+    "avg_heartrate": 105.8,
+    "longest_run_km": 4.58,
+    "fastest_pace_min_per_km": 4.3
   },
   "vs_previous_week": {
-    "distance_km_pct": null,
-    "moving_time_min_pct": null,
+    "distance_km_pct": -100.0,
+    "moving_time_min_pct": -100.0,
     "pace_min_per_km_pct": null
   },
   "vs_trailing_8wk_avg": {
-    "distance_km_pct": -15.9,
-    "moving_time_min_pct": -12.1
+    "distance_km_pct": -100.0,
+    "moving_time_min_pct": -100.0
   },
-  "trailing_8wk_avg_distance_km": 13.85,
+  "trailing_8wk_avg_distance_km": 11.59,
   "all_time": {
-    "weeks_tracked": 50,
-    "avg_weekly_distance_km": 13.74,
+    "weeks_tracked": 51,
+    "avg_weekly_distance_km": 13.47,
     "total_distance_km": 687.2,
     "best_week_distance_km": 48.95,
     "best_week_start": "2026-05-18"
   },
   "vs_all_time_avg": {
-    "distance_km_pct": -15.2
+    "distance_km_pct": -100.0
   }
 }
